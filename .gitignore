@@ -1,0 +1,40 @@
+# Java
+
+*.class
+*.jar
+*.war
+target/
+build/
+
+#IDE
+.idea/
+.vscode/
+*.iml
+
+# Angular
+node_modules/
+dist/
+.angular/
+
+#Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Logs
+*.log
+
+# OS
+ 
+.DS_Store
+Thumbs.db
+
+#Secrets
+*.pem
+*.key
